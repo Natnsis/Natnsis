@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://nasi.work"><img src="https://img.shields.io/badge/Portfolio-nasi.work-2ea44f?style=flat-square" alt="Portfolio" /></a>
-  <a href="https://github.com/Natnsis"><img src="https://img.shields.io/badge/GitHub-Natnsis-181717?style=flat-square&logo=github" alt="GitHub" /></a>
   <a href="https://linkedin.com/in/natnael-sisay-orcadev"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
 </p>
 
